@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Wire-Network/berkeley-softfloat-3
-    REF e9bb379fe5692c6cbb68fe077cfa7965dc497175
-    SHA512 0642a9e428fcfd137ec91d9dfde5b1b54102939c2841fb541777ea9ff0ccd0596e6c76cc1a6d0a9ece8f78d5160035fc7742e2aa7abf8fb33d0128485bc35b9b
+    REF eddfbd0be1ca36ad84e8989a54a659b315533427
+    SHA512 5336ec696737da26209e6ce54fddb44dc9a2bb817d96deb2ec34e237799880ec3dcd081b85af4c117d471328e3d0c4c06777b6aecc3e15e4dae83579fc524ae2
 )
 
 vcpkg_cmake_configure(
